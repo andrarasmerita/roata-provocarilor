@@ -161,43 +161,36 @@ footer {
     font-size: 0.75rem;
     color: #888;
 }
-
 @media (max-width: 900px) {
-    .wheel-container {
-        width: 320px;
-        height: 320px;
-    }
-}
-
-@media (max-width: 600px) {
-    .page {
-        padding: 12px 8px 24px;
-    }
-
-    header h1 {
-        font-size: 1.7rem;
-    }
-}
-
-@media (max-width: 768px) {
     .content {
         flex-direction: column;
         align-items: center;
+    }
+
+    .wheel-container {
+        width: 300px;
+        height: 300px;
     }
 
     .wheel-section,
     .controls-section {
         max-width: 100%;
         width: 100%;
-        margin: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .page {
+        padding: 12px 8px 24px;
     }
 
     .wheel-container {
-        width: 280px;
-        height: 280px;
-    }
-
-    #segmentsInput {
-        width: 100%;
+        width: 260px;
+        height: 260px;
     }
 }
+
