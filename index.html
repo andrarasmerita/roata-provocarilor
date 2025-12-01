@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Roata Provocărilor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>Roata Provocărilor</h1>
+            <p>Editați mai jos provocările, apoi apăsați <strong>„Actualizează roata”</strong> și <strong>„Învarte roata”</strong>.</p>
+        </header>
+
+        <main class="content">
+            <section class="wheel-section">
+                <div class="wheel-container">
+                    <canvas id="wheelCanvas" width="400" height="400"></canvas>
+                    <div class="pointer">▼</div>
+                </div>
+                <button id="spinButton" class="btn primary">Învarte roata</button>
+                <div id="result" class="result"></div>
+            </section>
+
+            <section class="controls-section">
+                <h2>Provocări</h2>
+                <p>Scrie câte o provocare pe fiecare linie:</p>
+                <textarea id="segmentsInput" rows="15">
+Fă o față amuzantă timp de 5 secunde
+Imită un animal la alegerea grupului
+Râzi fals timp de 10 secunde
+Spune „șase sași în șase saci” de 3 ori fără să greșești
+Fă un dans de 5 secunde
+Vorbește cu accent italian până la următoarea tură
+Spune un compliment sincer unei persoane la alegere
+Joacă 5 secunde de teatru mut, mimează o emoție
+Spune 3 motive pentru care azi e o zi grozavă
+                </textarea>
+                <button id="updateButton" class="btn secondary">Actualizează roata</button>
+                <p class="hint">Poți șterge aceste exemple și pune propriile provocări.</p>
+            </section>
+        </main>
+
+        <footer>
+            <small>Roata Provocărilor by Andra</small>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
